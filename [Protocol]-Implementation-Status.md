@@ -1,3 +1,6 @@
+# [Protocol] Implementation Status
+Here you see a list of all protobuf protocols and their implementation status on the emulator. Checked entries are already complete and fully implemented.
+
 - **Uncategorized**
   - [x] CheckFlag
 - **Channel**
@@ -54,6 +57,104 @@
   - [ ] FullCategoryResponse
   - [x] Identifier
 - **core**
-- **core**
-- **core**
-- **core**
+  - [x] AuthenticateConnection
+  - **[Enum]** ClientType
+  - [x] ConnectionAuthenticationStateUpdated
+  - **[Enum]** ConnectionType
+  - [x] ConnectRequest
+  - [x] ConnectResponse
+  - [ ] DisconnectRequest
+  - [x] FormattedText
+  - **[Enum]** Gender
+  - [ ] MessageWindow
+  - [ ] NewProtocol
+  - [x] Token
+- **login**
+  - [x] CreateDeviceTokenWebRequest
+  - [ ] CreatePasswordChangeTokenWebRequest
+  - [x] CreateTokenWebResponse
+  - [x] Credentials
+  - **[Enum]** CredentialsType
+  - [x] DeviceTokenData
+  - [ ] FacebookCredentialsData
+  - [ ] InitiatePasswordResetWebRequest
+  - [ ] InitiatePasswordResetWebResponse
+  - [ ] InitiatePasswordResetWebResult
+  - [x] PasswordCredentialsData
+  - [ ] SetPasswordCredentialsWebRequest
+  - [ ] SetPasswordCredentialsWebResponse
+  - [ ] SetPasswordCredentialsWebResult
+  - [x] TokenPayload
+  - [x] TokenRequestResult
+  - **[Enum]** TokenType
+  - [x] ValidateAuthTokenWebResponse
+  - **[Enum]** ValidateAuthTokenWebResult
+- **Messenger**
+  - [ ] ArchiveConversation
+  - [ ] ArchiveConversationStatusResponse
+  - [ ] ChangeIgnoreState
+  - [ ] ChangeIgnoreStateStatusResponse
+  - [x] ClientSettings
+  - [ ] ClientSettingsUpdatedEvent
+  - [ ] ContactList
+  - [ ] Conversation
+  - [ ] ConversationList
+  - [x] ConversationMessage
+  - [ ] ConversationSnapStatus
+  - [ ] ForwardMessage
+  - [ ] ForwardMessageStatusResponse
+  - [x] GetClientSettingsRequest
+  - [x] GetClientSettingsResponse
+  - **[Enum]** IgnoreStateAction
+  - [ ] MessageSendError
+  - [ ] MessageStatus
+  - [x] NewMessage
+  - [ ] QuoteMessage
+  - [ ] ReadAllConversations
+  - [ ] ReadAllConversationsStatusResponse
+  - [ ] ReadConversation
+  - [ ] ReadMessages
+  - [ ] RequestContactList
+  - [ ] RequestConversations
+  - [ ] RequestMessagesForConversation
+  - [ ] RequestSnapDownload
+  - [ ] RequestStarredMessages
+  - [x] SendMessage
+  - [x] SendMessageStatusResponse
+  - [ ] SendMessageToNick
+  - [ ] SendTyping
+  - [ ] SetClientSettingsRequest
+  - [ ] SetClientSettingsResponse
+  - [ ] SetClientSettingsResponse
+  - [ ] SetSnapsAllowedStatusResponse
+  - [ ] SetTyping
+  - [ ] SnapDownloadResponse
+  - [ ] SnapStatusUpdate
+  - [ ] StarMessages
+  - [ ] StarredMessages
+  - [ ] UnArchiveConversation
+  - [ ] UnreadConversation
+  - [ ] UnstarMessages
+  - [ ] UpdateConversationArchiveState
+  - [ ] UpdateInContactEndTimeRequest
+  - [ ] UpdateInContactEndTimeResponse
+- **registration**
+  - [x] Error
+  - **[Enum]** ErrorInfo
+  - **[Enum]** ErrorType
+  - [x] RegistrationRequest
+  - [x] RegistrationResponse
+  - **[Enum]** RequestType
+  - [x] Success
+- **UserData**
+  - [x] IgnoreListComplete
+  - [ ] IgnoreListUpdate
+  - [x] RequestIgnoreList
+  - [x] RequestUserData
+  - [x] RequestUserDataByNick
+  - [x] UserData
+  - [x] UserDataByNickRequest
+  - [x] UserDataRequest
+  - [x] UserDataResponse
+  - **[Enum]** Userfield
+  - **[Enum]** UserOnlineStatus
