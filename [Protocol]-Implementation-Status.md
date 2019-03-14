@@ -1,0 +1,59 @@
+- **Uncategorized**
+  - [x] CheckFlag
+- **Channel**
+  - [x] UserNicklistData
+  - [ ] UserLeftEvent
+  - [ ] UserKicked
+  - [ ] UserJoinedEvent
+  - [x] SlashCommand
+  - **[Enum]** ResponseStatus
+  - [ ] ResolveChannelNameToIdResponse
+  - [ ] ResolveChannelNameToIdRequest
+  - [ ] RequestNicklistIntern
+  - [ ] RequestNicklistForUser
+  - [x] RequestNicklist
+  - [x] RequestIgnoreList
+  - [x] PrivateMessageServer
+  - [ ] PrivateMessage
+  - [x] OnlineUsersResponse
+  - [x] OnlineUsersRequest
+  - [x] NicklistUpdate
+  - [x] NicklistChange
+  - [x] NicklistBootstrap
+  - **[Enum]** MessageType
+  - [x] MessageInChannelServer
+  - [ ] MessageInChannel
+  - [x] MessageID
+  - [ ] JoinChannelByName
+  - [x] JoinChannel
+  - [x] InitialChannelJoin
+  - [ ] IgnoreListUpdate
+  - [x] IgnoreListComplete
+  - [ ] DisconnectedByLegacyClientConnectEvent
+  - [x] ChannelListResponse
+  - [x] ChannelListRequest
+  - **[Enum]** ChannelIdentifier
+  - [x] **[RPC]** ChannelDataService (Only client-side)
+  - [ ] ChannelDataResponse
+  - [ ] ChannelDataRequest
+  - **[Enum]** ChannelDataId
+  - [ ] ChannelData
+  - [x] CannotJoinChannel
+- **ChannelList**
+  - [x] BatchedChannelMetaRequest
+  - [x] BatchedChannelMetaResponse
+  - [x] BatchedMetaRequestEntry
+  - [x] BootstrapRequestEntry
+  - [x] BootstrapResponseEntry
+  - **[Enum]** ChannelCategories
+  - [x] ChannelInfo
+  - [x] ChannelListBootstrapRequest
+  - [x] ChannelListBootstrapResponse
+  - [x] ChannelMeta
+  - [ ] FullCategoryRequest
+  - [ ] FullCategoryResponse
+  - [x] Identifier
+- **core**
+- **core**
+- **core**
+- **core**
