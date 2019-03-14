@@ -97,8 +97,8 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] ClientSettings
   - [ ] ClientSettingsUpdatedEvent
   - [ ] ContactList
-  - [ ] Conversation
-  - [ ] ConversationList
+  - [x] Conversation
+  - [x] ConversationList
   - [x] ConversationMessage
   - [ ] ConversationSnapStatus
   - [ ] ForwardMessage
@@ -115,7 +115,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [ ] ReadConversation
   - [ ] ReadMessages
   - [ ] RequestContactList
-  - [ ] RequestConversations
+  - [x] RequestConversations
   - [ ] RequestMessagesForConversation
   - [ ] RequestSnapDownload
   - [ ] RequestStarredMessages
