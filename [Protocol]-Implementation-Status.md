@@ -2,158 +2,158 @@
 Here you see a list of all protobuf protocols and their implementation status on the emulator. Checked entries are already complete and fully implemented.
 
 - ✔️ **Uncategorized**
-  - [x] CheckFlag
+  - [x] [CheckFlag](https://github.com/PineappleK3/Emulator/proto/CheckFlag.proto)
 - **Channel**
-  - [x] UserNicklistData
-  - [ ] UserLeftEvent
-  - [ ] UserKicked
-  - [ ] UserJoinedEvent
-  - [x] SlashCommand
-  - **[Enum]** ResponseStatus
-  - [ ] ResolveChannelNameToIdResponse
-  - [ ] ResolveChannelNameToIdRequest
-  - [ ] RequestNicklistIntern
-  - [ ] RequestNicklistForUser
-  - [x] RequestNicklist
-  - [x] RequestIgnoreList
-  - [x] PrivateMessageServer
-  - [ ] PrivateMessage
-  - [x] OnlineUsersResponse
-  - [x] OnlineUsersRequest
-  - [x] NicklistUpdate
-  - [x] NicklistChange
-  - [x] NicklistBootstrap
-  - **[Enum]** MessageType
-  - [x] MessageInChannelServer
-  - [ ] MessageInChannel
-  - [x] MessageID
-  - [ ] JoinChannelByName
-  - [x] JoinChannel
-  - [x] InitialChannelJoin
-  - [ ] IgnoreListUpdate
-  - [x] IgnoreListComplete
-  - [ ] DisconnectedByLegacyClientConnectEvent
-  - [x] ChannelListResponse
-  - [x] ChannelListRequest
-  - **[Enum]** ChannelIdentifier
-  - [x] **[RPC]** ChannelDataService (Only client-side)
-  - [x] ChannelDataResponse
-  - [x] ChannelDataRequest
-  - **[Enum]** ChannelDataId
-  - [x] ChannelData
-  - [x] CannotJoinChannel
+  - [x] [UserNicklistData](https://github.com/PineappleK3/Emulator/proto/Channel/UserNicklistData.proto)
+  - [ ] [UserLeftEvent](https://github.com/PineappleK3/Emulator/proto/Channel/UserLeftEvent.proto)
+  - [ ] [UserKicked](https://github.com/PineappleK3/Emulator/proto/Channel/UserKicked.proto)
+  - [ ] [UserJoinedEvent](https://github.com/PineappleK3/Emulator/proto/Channel/UserJoinedEvent.proto)
+  - [x] [SlashCommand](https://github.com/PineappleK3/Emulator/proto/Channel/SlashCommand.proto)
+  - **[Enum]** [ResponseStatus](https://github.com/PineappleK3/Emulator/proto/Channel/ResponseStatus.proto)
+  - [ ] [ResolveChannelNameToIdResponse](https://github.com/PineappleK3/Emulator/proto/Channel/ResolveChannelNameToIdResponse.proto)
+  - [ ] [ResolveChannelNameToIdRequest](https://github.com/PineappleK3/Emulator/proto/Channel/ResolveChannelNameToIdRequest.proto)
+  - [ ] [RequestNicklistIntern](https://github.com/PineappleK3/Emulator/proto/Channel/RequestNicklistIntern.proto)
+  - [ ] [RequestNicklistForUser](https://github.com/PineappleK3/Emulator/proto/Channel/RequestNicklistForUser.proto)
+  - [x] [RequestNicklist](https://github.com/PineappleK3/Emulator/proto/Channel/RequestNicklist.proto)
+  - [x] [RequestIgnoreList](https://github.com/PineappleK3/Emulator/proto/Channel/RequestIgnoreList.proto)
+  - [x] [PrivateMessageServer](https://github.com/PineappleK3/Emulator/proto/Channel/PrivateMessageServer.proto)
+  - [ ] [PrivateMessage](https://github.com/PineappleK3/Emulator/proto/Channel/PrivateMessage.proto)
+  - [x] [OnlineUsersResponse](https://github.com/PineappleK3/Emulator/proto/Channel/OnlineUsersResponse.proto)
+  - [x] [OnlineUsersRequest](https://github.com/PineappleK3/Emulator/proto/Channel/OnlineUsersRequest.proto)
+  - [x] [NicklistUpdate](https://github.com/PineappleK3/Emulator/proto/Channel/NicklistUpdate.proto)
+  - [x] [NicklistChange](https://github.com/PineappleK3/Emulator/proto/Channel/NicklistChange.proto)
+  - [x] [NicklistBootstrap](https://github.com/PineappleK3/Emulator/proto/Channel/NicklistBootstrap.proto)
+  - **[Enum]** [MessageType](https://github.com/PineappleK3/Emulator/proto/Channel/MessageType.proto)
+  - [x] [MessageInChannelServer](https://github.com/PineappleK3/Emulator/proto/Channel/MessageInChannelServer.proto)
+  - [ ] [MessageInChannel](https://github.com/PineappleK3/Emulator/proto/Channel/MessageInChannel.proto)
+  - [x] [MessageID](https://github.com/PineappleK3/Emulator/proto/Channel/MessageID.proto)
+  - [ ] [JoinChannelByName](https://github.com/PineappleK3/Emulator/proto/Channel/JoinChannelByName.proto)
+  - [x] [JoinChannel](https://github.com/PineappleK3/Emulator/proto/Channel/JoinChannel.proto)
+  - [x] [InitialChannelJoin](https://github.com/PineappleK3/Emulator/proto/Channel/InitialChannelJoin.proto)
+  - [ ] [IgnoreListUpdate](https://github.com/PineappleK3/Emulator/proto/Channel/IgnoreListUpdate.proto)
+  - [x] [IgnoreListComplete](https://github.com/PineappleK3/Emulator/proto/Channel/IgnoreListComplete.proto)
+  - [ ] [DisconnectedByLegacyClientConnectEvent](https://github.com/PineappleK3/Emulator/proto/Channel/DisconnectedByLegacyClientConnectEvent.proto)
+  - [x] [ChannelListResponse](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelListResponse.proto)
+  - [x] [ChannelListRequest](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelListRequest.proto)
+  - **[Enum]** [ChannelIdentifier](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelIdentifier.proto)
+  - [x] **[RPC]** [ChannelDataService](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelDataService.proto) (Only client-side)
+  - [x] [ChannelDataResponse](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelDataResponse.proto)
+  - [x] [ChannelDataRequest](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelDataRequest.proto)
+  - **[Enum]** [ChannelDataId](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelDataId.proto)
+  - [x] [ChannelData](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelData.proto)
+  - [x] [CannotJoinChannel](https://github.com/PineappleK3/Emulator/proto/Channel/CannotJoinChannel.proto)
 - ✔️ **ChannelList**
-  - [x] BatchedChannelMetaRequest
-  - [x] BatchedChannelMetaResponse
-  - [x] BatchedMetaRequestEntry
-  - [x] BootstrapRequestEntry
-  - [x] BootstrapResponseEntry
-  - **[Enum]** ChannelCategories
-  - [x] ChannelInfo
-  - [x] ChannelListBootstrapRequest
-  - [x] ChannelListBootstrapResponse
-  - [x] ChannelMeta
-  - [x] FullCategoryRequest
-  - [x] FullCategoryResponse
-  - [x] Identifier
+  - [x] [BatchedChannelMetaRequest](https://github.com/PineappleK3/Emulator/proto/Channel/BatchedChannelMetaRequest.proto)
+  - [x] [BatchedChannelMetaResponse](https://github.com/PineappleK3/Emulator/proto/Channel/BatchedChannelMetaResponse.proto)
+  - [x] [BatchedMetaRequestEntry](https://github.com/PineappleK3/Emulator/proto/Channel/BatchedMetaRequestEntry.proto)
+  - [x] [BootstrapRequestEntry](https://github.com/PineappleK3/Emulator/proto/Channel/BootstrapRequestEntry.proto)
+  - [x] [BootstrapResponseEntry](https://github.com/PineappleK3/Emulator/proto/Channel/BootstrapResponseEntry.proto)
+  - **[Enum]** [ChannelCategories](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelCategories.proto)
+  - [x] [ChannelInfo](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelInfo.proto)
+  - [x] [ChannelListBootstrapRequest](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelListBootstrapRequest.proto)
+  - [x] [ChannelListBootstrapResponse](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelListBootstrapResponse.proto)
+  - [x] [ChannelMeta](https://github.com/PineappleK3/Emulator/proto/Channel/ChannelMeta.proto)
+  - [x] [FullCategoryRequest](https://github.com/PineappleK3/Emulator/proto/Channel/FullCategoryRequest.proto)
+  - [x] [FullCategoryResponse](https://github.com/PineappleK3/Emulator/proto/Channel/FullCategoryResponse.proto)
+  - [x] [Identifier](https://github.com/PineappleK3/Emulator/proto/Channel/Identifier.proto)
 - **core**
-  - [x] AuthenticateConnection
-  - **[Enum]** ClientType
-  - [x] ConnectionAuthenticationStateUpdated
-  - **[Enum]** ConnectionType
-  - [x] ConnectRequest
-  - [x] ConnectResponse
-  - [ ] DisconnectRequest
-  - [x] FormattedText
-  - **[Enum]** Gender
-  - [ ] MessageWindow
-  - [ ] NewProtocol
-  - [x] Token
+  - [x] [AuthenticateConnection](https://github.com/PineappleK3/Emulator/proto/core/AuthenticateConnection.proto)
+  - **[Enum]** [ClientType](https://github.com/PineappleK3/Emulator/proto/core/ClientType.proto)
+  - [x] [ConnectionAuthenticationStateUpdated](https://github.com/PineappleK3/Emulator/proto/core/ConnectionAuthenticationStateUpdated.proto)
+  - **[Enum]** [ConnectionType](https://github.com/PineappleK3/Emulator/proto/core/ConnectionType.proto)
+  - [x] [ConnectRequest](https://github.com/PineappleK3/Emulator/proto/core/ConnectRequest.proto)
+  - [x] [ConnectResponse](https://github.com/PineappleK3/Emulator/proto/core/ConnectResponse.proto)
+  - [ ] [DisconnectRequest](https://github.com/PineappleK3/Emulator/proto/core/DisconnectRequest.proto)
+  - [x] [FormattedText](https://github.com/PineappleK3/Emulator/proto/core/FormattedText.proto)
+  - **[Enum]** [Gender](https://github.com/PineappleK3/Emulator/proto/core/Gender.proto)
+  - [ ] [MessageWindow](https://github.com/PineappleK3/Emulator/proto/core/MessageWindow.proto)
+  - [ ] [NewProtocol](https://github.com/PineappleK3/Emulator/proto/core/NewProtocol.proto)
+  - [x] [Token](https://github.com/PineappleK3/Emulator/proto/core/Token.proto)
 - **login**
-  - [x] CreateDeviceTokenWebRequest
-  - [ ] CreatePasswordChangeTokenWebRequest
-  - [x] CreateTokenWebResponse
-  - [x] Credentials
-  - **[Enum]** CredentialsType
-  - [x] DeviceTokenData
-  - _Unsupported_ FacebookCredentialsData
-  - [ ] InitiatePasswordResetWebRequest
-  - [ ] InitiatePasswordResetWebResponse
-  - [ ] InitiatePasswordResetWebResult
-  - [x] PasswordCredentialsData
-  - [ ] SetPasswordCredentialsWebRequest
-  - [ ] SetPasswordCredentialsWebResponse
-  - [ ] SetPasswordCredentialsWebResult
-  - [x] TokenPayload
-  - [x] TokenRequestResult
-  - **[Enum]** TokenType
-  - [x] ValidateAuthTokenWebResponse
-  - **[Enum]** ValidateAuthTokenWebResult
+  - [x] [CreateDeviceTokenWebRequest](https://github.com/PineappleK3/Emulator/proto/login/CreateDeviceTokenWebRequest.proto)
+  - [ ] [CreatePasswordChangeTokenWebRequest](https://github.com/PineappleK3/Emulator/proto/login/CreatePasswordChangeTokenWebRequest.proto)
+  - [x] [CreateTokenWebResponse](https://github.com/PineappleK3/Emulator/proto/login/CreateTokenWebResponse.proto)
+  - [x] [Credentials](https://github.com/PineappleK3/Emulator/proto/login/Credentials.proto)
+  - **[Enum]** [CredentialsType](https://github.com/PineappleK3/Emulator/proto/login/CredentialsType.proto)
+  - [x] [DeviceTokenData](https://github.com/PineappleK3/Emulator/proto/login/DeviceTokenData.proto)
+  - _Unsupported_ ~FacebookCredentialsData~
+  - [ ] [InitiatePasswordResetWebRequest](https://github.com/PineappleK3/Emulator/proto/login/InitiatePasswordResetWebRequest.proto)
+  - [ ] [InitiatePasswordResetWebResponse](https://github.com/PineappleK3/Emulator/proto/login/InitiatePasswordResetWebResponse.proto)
+  - [ ] [InitiatePasswordResetWebResult](https://github.com/PineappleK3/Emulator/proto/login/InitiatePasswordResetWebResult.proto)
+  - [x] [PasswordCredentialsData](https://github.com/PineappleK3/Emulator/proto/login/PasswordCredentialsData.proto)
+  - [ ] [SetPasswordCredentialsWebRequest](https://github.com/PineappleK3/Emulator/proto/login/SetPasswordCredentialsWebRequest.proto)
+  - [ ] [SetPasswordCredentialsWebResponse](https://github.com/PineappleK3/Emulator/proto/login/SetPasswordCredentialsWebResponse.proto)
+  - [ ] [SetPasswordCredentialsWebResult](https://github.com/PineappleK3/Emulator/proto/login/SetPasswordCredentialsWebResult.proto)
+  - [x] [TokenPayload](https://github.com/PineappleK3/Emulator/proto/login/TokenPayload.proto)
+  - [x] [TokenRequestResult](https://github.com/PineappleK3/Emulator/proto/login/TokenRequestResult.proto)
+  - **[Enum]** [TokenType](https://github.com/PineappleK3/Emulator/proto/login/TokenType.proto)
+  - [x] [ValidateAuthTokenWebResponse](https://github.com/PineappleK3/Emulator/proto/login/ValidateAuthTokenWebResponse.proto)
+  - **[Enum]** [ValidateAuthTokenWebResult](https://github.com/PineappleK3/Emulator/proto/login/ValidateAuthTokenWebResult.proto)
 - **Messenger**
-  - [ ] ArchiveConversation
-  - [ ] ArchiveConversationStatusResponse
-  - [x] ChangeIgnoreState
-  - [ ] ChangeIgnoreStateStatusResponse
-  - [x] ClientSettings
-  - [ ] ClientSettingsUpdatedEvent
-  - [ ] ContactList
-  - [x] Conversation
-  - [x] ConversationList
-  - [x] ConversationMessage
-  - [ ] ConversationSnapStatus
-  - [ ] ForwardMessage
-  - [ ] ForwardMessageStatusResponse
-  - [x] GetClientSettingsRequest
-  - [x] GetClientSettingsResponse
-  - **[Enum]** IgnoreStateAction
-  - [ ] MessageSendError
-  - [ ] MessageStatus
-  - [x] NewMessage
-  - [ ] QuoteMessage
-  - [ ] ReadAllConversations
-  - [ ] ReadAllConversationsStatusResponse
-  - [ ] ReadConversation
-  - [ ] ReadMessages
-  - [ ] RequestContactList
-  - [x] RequestConversations
-  - [ ] RequestMessagesForConversation
-  - [ ] RequestSnapDownload
-  - [ ] RequestStarredMessages
-  - [x] SendMessage
-  - [x] SendMessageStatusResponse
-  - [ ] SendMessageToNick
-  - [ ] SendTyping
-  - [x] SetClientSettingsRequest
-  - [x] SetClientSettingsResponse
-  - [ ] SetSnapsAllowedStatusResponse
-  - [ ] SetTyping
-  - [ ] SnapDownloadResponse
-  - [ ] SnapStatusUpdate
-  - [ ] StarMessages
-  - [ ] StarredMessages
-  - [ ] UnArchiveConversation
-  - [ ] UnreadConversation
-  - [ ] UnstarMessages
-  - [ ] UpdateConversationArchiveState
-  - [ ] UpdateInContactEndTimeRequest
-  - [ ] UpdateInContactEndTimeResponse
+  - [ ] [ArchiveConversation](https://github.com/PineappleK3/Emulator/proto/Messenger/ArchiveConversation.proto)
+  - [ ] [ArchiveConversationStatusResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/ArchiveConversationStatusResponse.proto)
+  - [x] [ChangeIgnoreState](https://github.com/PineappleK3/Emulator/proto/Messenger/ChangeIgnoreState.proto)
+  - [ ] [ChangeIgnoreStateStatusResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/ChangeIgnoreStateStatusResponse.proto)
+  - [x] [ClientSettings](https://github.com/PineappleK3/Emulator/proto/Messenger/ClientSettings.proto)
+  - [ ] [ClientSettingsUpdatedEvent](https://github.com/PineappleK3/Emulator/proto/Messenger/ClientSettingsUpdatedEvent.proto)
+  - [ ] [ContactList](https://github.com/PineappleK3/Emulator/proto/Messenger/ContactList.proto)
+  - [x] [Conversation](https://github.com/PineappleK3/Emulator/proto/Messenger/Conversation.proto)
+  - [x] [ConversationList](https://github.com/PineappleK3/Emulator/proto/Messenger/ConversationList.proto)
+  - [x] [ConversationMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/ConversationMessage.proto)
+  - [ ] [ConversationSnapStatus](https://github.com/PineappleK3/Emulator/proto/Messenger/ConversationSnapStatus.proto)
+  - [ ] [ForwardMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/ForwardMessage.proto)
+  - [ ] [ForwardMessageStatusResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/ForwardMessageStatusResponse.proto)
+  - [x] [GetClientSettingsRequest](https://github.com/PineappleK3/Emulator/proto/Messenger/GetClientSettingsRequest.proto)
+  - [x] [GetClientSettingsResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/GetClientSettingsResponse.proto)
+  - **[Enum]** [IgnoreStateAction](https://github.com/PineappleK3/Emulator/proto/Messenger/IgnoreStateAction.proto)
+  - [x] [MessageSendError](https://github.com/PineappleK3/Emulator/proto/Messenger/MessageSendError.proto)
+  - [y] [MessageStatus](https://github.com/PineappleK3/Emulator/proto/Messenger/MessageStatus.proto)
+  - [x] [NewMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/NewMessage.proto)
+  - [ ] [QuoteMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/QuoteMessage.proto)
+  - [ ] [ReadAllConversations](https://github.com/PineappleK3/Emulator/proto/Messenger/ReadAllConversations.proto)
+  - [ ] [ReadAllConversationsStatusResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/ReadAllConversationsStatusResponse.proto)
+  - [ ] [ReadConversation](https://github.com/PineappleK3/Emulator/proto/Messenger/ReadConversation.proto)
+  - [ ] [ReadMessages](https://github.com/PineappleK3/Emulator/proto/Messenger/ReadMessages.proto)
+  - [ ] [RequestContactList](https://github.com/PineappleK3/Emulator/proto/Messenger/RequestContactList.proto)
+  - [x] [RequestConversations](https://github.com/PineappleK3/Emulator/proto/Messenger/RequestConversations.proto)
+  - [ ] [RequestMessagesForConversation](https://github.com/PineappleK3/Emulator/proto/Messenger/RequestMessagesForConversation.proto)
+  - [ ] [RequestSnapDownload](https://github.com/PineappleK3/Emulator/proto/Messenger/RequestSnapDownload.proto)
+  - [ ] [RequestStarredMessages](https://github.com/PineappleK3/Emulator/proto/Messenger/RequestStarredMessages.proto)
+  - [x] [SendMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/SendMessage.proto)
+  - [x] [SendMessageStatusResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/SendMessageStatusResponse.proto)
+  - [ ] [SendMessageToNick](https://github.com/PineappleK3/Emulator/proto/Messenger/SendMessageToNick.proto)
+  - [ ] [SendTyping](https://github.com/PineappleK3/Emulator/proto/Messenger/SendTyping.proto)
+  - [x] [SetClientSettingsRequest](https://github.com/PineappleK3/Emulator/proto/Messenger/SetClientSettingsRequest.proto)
+  - [x] [SetClientSettingsResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/SetClientSettingsResponse.proto)
+  - [ ] [SetSnapsAllowedStatusResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/SetSnapsAllowedStatusResponse.proto)
+  - [ ] [SetTyping](https://github.com/PineappleK3/Emulator/proto/Messenger/SetTyping.proto)
+  - [ ] [SnapDownloadResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/SnapDownloadResponse.proto)
+  - [ ] [SnapStatusUpdate](https://github.com/PineappleK3/Emulator/proto/Messenger/SnapStatusUpdate.proto)
+  - [ ] [StarMessages](https://github.com/PineappleK3/Emulator/proto/Messenger/StarMessages.proto)
+  - [ ] [StarredMessages](https://github.com/PineappleK3/Emulator/proto/Messenger/StarredMessages.proto)
+  - [ ] [UnArchiveConversation](https://github.com/PineappleK3/Emulator/proto/Messenger/UnArchiveConversation.proto)
+  - [ ] [UnreadConversation](https://github.com/PineappleK3/Emulator/proto/Messenger/UnreadConversation.proto)
+  - [ ] [UnstarMessages](https://github.com/PineappleK3/Emulator/proto/Messenger/UnstarMessages.proto)
+  - [ ] [UpdateConversationArchiveState](https://github.com/PineappleK3/Emulator/proto/Messenger/UpdateConversationArchiveState.proto)
+  - [ ] [UpdateInContactEndTimeRequest](https://github.com/PineappleK3/Emulator/proto/Messenger/UpdateInContactEndTimeRequest.proto)
+  - [ ] [UpdateInContactEndTimeResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/UpdateInContactEndTimeResponse.proto)
 - ✔️ **registration**
-  - [x] Error
-  - **[Enum]** ErrorInfo
-  - **[Enum]** ErrorType
-  - [x] RegistrationRequest
-  - [x] RegistrationResponse
-  - **[Enum]** RequestType
-  - [x] Success
+  - [x] [Error](https://github.com/PineappleK3/Emulator/proto/registration/Error.proto)
+  - **[Enum]** [ErrorInfo](https://github.com/PineappleK3/Emulator/proto/registration/ErrorInfo.proto)
+  - **[Enum]** [ErrorType](https://github.com/PineappleK3/Emulator/proto/registration/ErrorType.proto)
+  - [x] [RegistrationRequest](https://github.com/PineappleK3/Emulator/proto/registration/RegistrationRequest.proto)
+  - [x] [RegistrationResponse](https://github.com/PineappleK3/Emulator/proto/registration/RegistrationResponse.proto)
+  - **[Enum]** [RequestType](https://github.com/PineappleK3/Emulator/proto/registration/RequestType.proto)
+  - [x] [Success](https://github.com/PineappleK3/Emulator/proto/registration/Success.proto)
 - ✔️ **UserData**
-  - [x] IgnoreListComplete
-  - [x] IgnoreListUpdate
-  - [x] RequestIgnoreList
-  - [x] RequestUserData
-  - [x] RequestUserDataByNick
-  - [x] UserData
-  - [x] UserDataByNickRequest
-  - [x] UserDataRequest
-  - [x] UserDataResponse
-  - **[Enum]** Userfield
-  - **[Enum]** UserOnlineStatus
+  - [x] [IgnoreListComplete](https://github.com/PineappleK3/Emulator/proto/UserData/IgnoreListComplete.proto)
+  - [x] [IgnoreListUpdate](https://github.com/PineappleK3/Emulator/proto/UserData/IgnoreListUpdate.proto)
+  - [x] [RequestIgnoreList](https://github.com/PineappleK3/Emulator/proto/UserData/RequestIgnoreList.proto)
+  - [x] [RequestUserData](https://github.com/PineappleK3/Emulator/proto/UserData/RequestUserData.proto)
+  - [x] [RequestUserDataByNick](https://github.com/PineappleK3/Emulator/proto/UserData/RequestUserDataByNick.proto)
+  - [x] [UserData](https://github.com/PineappleK3/Emulator/proto/UserData/UserData.proto)
+  - [x] [UserDataByNickRequest](https://github.com/PineappleK3/Emulator/proto/UserData/UserDataByNickRequest.proto)
+  - [x] [UserDataRequest](https://github.com/PineappleK3/Emulator/proto/UserData/UserDataRequest.proto)
+  - [x] [UserDataResponse](https://github.com/PineappleK3/Emulator/proto/UserData/UserDataResponse.proto)
+  - **[Enum]** [Userfield](https://github.com/PineappleK3/Emulator/proto/UserData/Userfield.proto)
+  - **[Enum]** [UserOnlineStatus](https://github.com/PineappleK3/Emulator/proto/UserData/UserOnlineStatus.proto)
