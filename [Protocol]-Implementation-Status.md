@@ -37,10 +37,10 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] ChannelListRequest
   - **[Enum]** ChannelIdentifier
   - [x] **[RPC]** ChannelDataService (Only client-side)
-  - [ ] ChannelDataResponse
-  - [ ] ChannelDataRequest
+  - [x] ChannelDataResponse
+  - [x] ChannelDataRequest
   - **[Enum]** ChannelDataId
-  - [ ] ChannelData
+  - [x] ChannelData
   - [x] CannotJoinChannel
 - **ChannelList**
   - [x] BatchedChannelMetaRequest
@@ -76,7 +76,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] Credentials
   - **[Enum]** CredentialsType
   - [x] DeviceTokenData
-  - [ ] FacebookCredentialsData
+  - _Unsupported_ FacebookCredentialsData
   - [ ] InitiatePasswordResetWebRequest
   - [ ] InitiatePasswordResetWebResponse
   - [ ] InitiatePasswordResetWebResult
@@ -92,7 +92,7 @@ Here you see a list of all protobuf protocols and their implementation status on
 - **Messenger**
   - [ ] ArchiveConversation
   - [ ] ArchiveConversationStatusResponse
-  - [ ] ChangeIgnoreState
+  - [x] ChangeIgnoreState
   - [ ] ChangeIgnoreStateStatusResponse
   - [x] ClientSettings
   - [ ] ClientSettingsUpdatedEvent
@@ -123,9 +123,8 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] SendMessageStatusResponse
   - [ ] SendMessageToNick
   - [ ] SendTyping
-  - [ ] SetClientSettingsRequest
-  - [ ] SetClientSettingsResponse
-  - [ ] SetClientSettingsResponse
+  - [x] SetClientSettingsRequest
+  - [x] SetClientSettingsResponse
   - [ ] SetSnapsAllowedStatusResponse
   - [ ] SetTyping
   - [ ] SnapDownloadResponse
@@ -148,7 +147,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] Success
 - **UserData**
   - [x] IgnoreListComplete
-  - [ ] IgnoreListUpdate
+  - [x] IgnoreListUpdate
   - [x] RequestIgnoreList
   - [x] RequestUserData
   - [x] RequestUserDataByNick
