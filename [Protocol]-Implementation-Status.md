@@ -107,7 +107,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] [GetClientSettingsResponse](https://github.com/PineappleK3/Emulator/proto/Messenger/GetClientSettingsResponse.proto)
   - **[Enum]** [IgnoreStateAction](https://github.com/PineappleK3/Emulator/proto/Messenger/IgnoreStateAction.proto)
   - [x] [MessageSendError](https://github.com/PineappleK3/Emulator/proto/Messenger/MessageSendError.proto)
-  - [y] [MessageStatus](https://github.com/PineappleK3/Emulator/proto/Messenger/MessageStatus.proto)
+  - [x] [MessageStatus](https://github.com/PineappleK3/Emulator/proto/Messenger/MessageStatus.proto)
   - [x] [NewMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/NewMessage.proto)
   - [ ] [QuoteMessage](https://github.com/PineappleK3/Emulator/proto/Messenger/QuoteMessage.proto)
   - [ ] [ReadAllConversations](https://github.com/PineappleK3/Emulator/proto/Messenger/ReadAllConversations.proto)
