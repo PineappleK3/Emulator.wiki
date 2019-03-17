@@ -16,11 +16,13 @@ The `config.json` is stored on your root-path of the Emulator.
 |**USERS**|`<string>`|`users`|
 |**USERS_DATA**|`<string>`|`users_data`|
 |**USERS_FLAGS**|`<string>`|`users_flags`|
-|**IGNORE_LIST**|`<string>`|`users_ignore`|
-|**MESSAGES**|`<string>`|`messages`|
+|**USERS_IGNORE_LIST**|`<string>`|`users_ignorelist`|
 |**CHANNELS**|`<string>`|`channels`|
 |**CHANNELS_CATEGORIES**|`<string>`|`channels_categories`|
 |**CHANNELS_STYLES**|`<string>`|`channels_styles`|
+|**CONVERSATIONS**|`<string>`|`conversations`|
+|**CONVERSATIONS_MESSAGES**|`<string>`|`conversations_messages`|
+|**CONVERSATIONS_PARTICIPANTS**|`<string>`|`conversations_participants`|
 
 ### SSL
 |Name	| Type	|Default |Description	|
