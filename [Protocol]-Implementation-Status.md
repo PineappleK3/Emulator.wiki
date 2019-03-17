@@ -1,7 +1,7 @@
 # [Protocol] Implementation Status
 Here you see a list of all protobuf protocols and their implementation status on the emulator. Checked entries are already complete and fully implemented.
 
-- :heavy_check_mark: **Uncategorized**
+- ✔️ **Uncategorized**
   - [x] CheckFlag
 - **Channel**
   - [x] UserNicklistData
@@ -42,7 +42,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - **[Enum]** ChannelDataId
   - [x] ChannelData
   - [x] CannotJoinChannel
-- **ChannelList**
+- ✔️ **ChannelList**
   - [x] BatchedChannelMetaRequest
   - [x] BatchedChannelMetaResponse
   - [x] BatchedMetaRequestEntry
@@ -53,8 +53,8 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] ChannelListBootstrapRequest
   - [x] ChannelListBootstrapResponse
   - [x] ChannelMeta
-  - [ ] FullCategoryRequest
-  - [ ] FullCategoryResponse
+  - [x] FullCategoryRequest
+  - [x] FullCategoryResponse
   - [x] Identifier
 - **core**
   - [x] AuthenticateConnection
@@ -137,7 +137,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [ ] UpdateConversationArchiveState
   - [ ] UpdateInContactEndTimeRequest
   - [ ] UpdateInContactEndTimeResponse
-- :heavy_check_mark: **registration**
+- ✔️ **registration**
   - [x] Error
   - **[Enum]** ErrorInfo
   - **[Enum]** ErrorType
@@ -145,7 +145,7 @@ Here you see a list of all protobuf protocols and their implementation status on
   - [x] RegistrationResponse
   - **[Enum]** RequestType
   - [x] Success
-- :heavy_check_mark: **UserData**
+- ✔️ **UserData**
   - [x] IgnoreListComplete
   - [x] IgnoreListUpdate
   - [x] RequestIgnoreList
